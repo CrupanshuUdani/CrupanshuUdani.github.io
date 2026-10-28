@@ -2,6 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import { useMemo } from "react";
 import type { Project, SectionCopy } from "@shared/schema";
 import SectionTitle from "./SectionTitle";
+import { getGoatCounterClickEvent } from "../../lib/tracking";
 
 function ProjectCard({ project, index }: { project: Project; index: number }) {
   return (
@@ -18,6 +19,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           <a
             aria-label={`Open ${project.name}`}
             className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-border bg-background hover-elevate active-elevate-2"
+            data-goatcounter-click={getGoatCounterClickEvent(project.links[0].href)}
             data-testid={`link-project-${index}`}
             href={project.links[0].href}
             rel="noopener noreferrer"

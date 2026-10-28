@@ -1,6 +1,7 @@
 import { Menu, Moon, Sun, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { Link } from "@shared/schema";
+import { getGoatCounterClickEvent } from "../../lib/tracking";
 
 function scrollToHash(hash: string) {
   const id = hash.replace("#", "");
@@ -103,6 +104,7 @@ export default function Header({ navigation, name, tagline }: { navigation: Link
           {nav.map((item) => (
             <a
               className="rounded-full px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+              data-goatcounter-click={getGoatCounterClickEvent(item.href)}
               data-testid={`link-nav-${item.label.toLowerCase()}`}
               href={navHref(item.href)}
               key={item.href}
@@ -131,6 +133,7 @@ export default function Header({ navigation, name, tagline }: { navigation: Link
             {nav.map((item) => (
               <a
                 className="rounded-md px-3 py-3 text-left text-sm font-semibold text-muted-foreground hover:bg-secondary hover:text-foreground"
+                data-goatcounter-click={getGoatCounterClickEvent(item.href)}
                 data-testid={`link-mobile-nav-${item.label.toLowerCase()}`}
                 href={navHref(item.href)}
                 key={item.href}

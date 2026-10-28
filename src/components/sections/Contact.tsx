@@ -1,5 +1,6 @@
 import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
 import type { Portfolio } from "@shared/schema";
+import { getGoatCounterClickEvent } from "../../lib/tracking";
 
 export default function Contact({ portfolio }: { portfolio: Portfolio }) {
   return (
@@ -14,6 +15,7 @@ export default function Contact({ portfolio }: { portfolio: Portfolio }) {
           {portfolio.profile.links.map((link) => (
             <a
               className="inline-flex min-h-11 items-center justify-between gap-3 rounded-md border border-border bg-background px-4 py-3 text-sm font-bold hover-elevate active-elevate-2"
+              data-goatcounter-click={getGoatCounterClickEvent(link.href)}
               data-testid={`link-footer-${link.label.toLowerCase()}`}
               href={link.href}
               key={link.href}

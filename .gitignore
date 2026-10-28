@@ -26,3 +26,7 @@ docs/superpowers/
 
 # Claude Code plugin session state — local only
 .no-amnesia/
+
+# Teamwork agent metadata — local only
+.agents/
+
