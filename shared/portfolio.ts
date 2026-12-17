@@ -22,7 +22,6 @@ export const portfolio: Portfolio = {
     rolesOfInterest: ROLES_OF_INTEREST,
     portrait: {
       src: "/portrait.webp",
-      fallbackSrc: "/profile-pic.jpeg",
       alt: "Crupanshu Udani",
       roleBadge: "ROOT PLATFORM NODE (ONLINE)",
       frameStyle: "cyber-hud",

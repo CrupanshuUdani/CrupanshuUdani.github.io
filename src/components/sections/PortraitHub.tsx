@@ -18,7 +18,7 @@ export default function PortraitHub({
   portrait,
 }: PortraitHubProps) {
   const primarySrc = portrait?.src ?? "/portrait.webp";
-  const fallbackSrc = portrait?.fallbackSrc ?? "/profile-pic.jpeg";
+  const fallbackSrc = portrait?.fallbackSrc;
   const altText = portrait?.alt ?? name;
   const roleBadge = portrait?.roleBadge ?? "ROOT PLATFORM NODE (ONLINE)";
   const [imageSrc, setImageSrc] = useState<string>(primarySrc);
