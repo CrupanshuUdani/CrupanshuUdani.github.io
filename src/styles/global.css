@@ -45,9 +45,16 @@
   --chart-4: 97 35% 43%;
   --chart-5: 325 35% 42%;
 
-  --font-sans: "Satoshi", "Inter", sans-serif;
-  --font-serif: "Cabinet Grotesk", "Georgia", serif;
-  --font-mono: "SFMono-Regular", "JetBrains Mono", monospace;
+  /* Multi-cluster theme accents */
+  --accent-infra: 38 92% 50%;
+  --accent-mlops: 271 91% 65%;
+  --accent-lead: 160 84% 39%;
+  --accent-cyan: 199 89% 48%;
+
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Space Grotesk", "IBM Plex Sans", sans-serif;
+  --font-serif: "Space Grotesk", "Georgia", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --radius: 0.625rem;
   --shadow-2xs: 0 1px 2px hsl(198 37% 13% / 0.04);
   --shadow-xs: 0 1px 3px hsl(198 37% 13% / 0.06);
@@ -77,48 +84,57 @@
   --elevate-1: rgba(255, 255, 255, 0.05);
   --elevate-2: rgba(255, 255, 255, 0.1);
 
-  --background: 204 28% 7%;
-  --foreground: 45 32% 90%;
-  --border: 202 18% 18%;
-  --card: 202 24% 10%;
-  --card-foreground: 45 32% 90%;
-  --card-border: 202 18% 16%;
-  --sidebar: 204 26% 9%;
-  --sidebar-foreground: 45 32% 90%;
-  --sidebar-border: 202 18% 17%;
-  --sidebar-primary: 184 51% 58%;
-  --sidebar-primary-foreground: 204 28% 7%;
-  --sidebar-accent: 202 18% 16%;
-  --sidebar-accent-foreground: 45 32% 90%;
-  --sidebar-ring: 184 51% 58%;
-  --popover: 202 24% 10%;
-  --popover-foreground: 45 32% 90%;
-  --popover-border: 202 18% 16%;
-  --primary: 184 51% 58%;
-  --primary-foreground: 204 28% 7%;
-  --secondary: 202 18% 16%;
-  --secondary-foreground: 45 32% 90%;
-  --muted: 202 18% 15%;
-  --muted-foreground: 43 11% 68%;
-  --accent: 38 87% 62%;
-  --accent-foreground: 204 28% 7%;
+  /* Deep obsidian space void #05050a */
+  --background: 240 33% 3%;
+  --foreground: 210 40% 96%;
+  --border: 220 20% 16%;
+  --card: 222 47% 7%;
+  --card-foreground: 210 40% 96%;
+  --card-border: 220 20% 18%;
+  --sidebar: 240 30% 5%;
+  --sidebar-foreground: 210 40% 96%;
+  --sidebar-border: 220 20% 16%;
+  --sidebar-primary: 199 89% 48%;
+  --sidebar-primary-foreground: 240 33% 3%;
+  --sidebar-accent: 220 20% 14%;
+  --sidebar-accent-foreground: 210 40% 96%;
+  --sidebar-ring: 199 89% 48%;
+  --popover: 222 47% 7%;
+  --popover-foreground: 210 40% 96%;
+  --popover-border: 220 20% 18%;
+  --primary: 199 89% 48%;
+  --primary-foreground: 240 33% 3%;
+  --secondary: 220 20% 14%;
+  --secondary-foreground: 210 40% 96%;
+  --muted: 220 18% 14%;
+  --muted-foreground: 215 20% 65%;
+  --accent: 38 92% 50%;
+  --accent-foreground: 240 33% 3%;
   --destructive: 0 60% 56%;
-  --destructive-foreground: 45 32% 90%;
-  --input: 202 18% 26%;
-  --ring: 184 51% 58%;
-  --chart-1: 184 51% 58%;
-  --chart-2: 38 87% 62%;
-  --chart-3: 204 53% 65%;
-  --chart-4: 97 39% 57%;
+  --destructive-foreground: 210 40% 96%;
+  --input: 220 20% 24%;
+  --ring: 199 89% 48%;
+  --chart-1: 199 89% 48%;
+  --chart-2: 38 92% 50%;
+  --chart-3: 271 91% 65%;
+  --chart-4: 160 84% 39%;
   --chart-5: 325 48% 62%;
-  --shadow-2xs: 0 1px 2px hsl(0 0% 0% / 0.18);
-  --shadow-xs: 0 1px 3px hsl(0 0% 0% / 0.22);
-  --shadow-sm: 0 2px 8px hsl(0 0% 0% / 0.28);
-  --shadow: 0 10px 30px hsl(0 0% 0% / 0.32);
-  --shadow-md: 0 16px 44px hsl(0 0% 0% / 0.38);
-  --shadow-lg: 0 24px 80px hsl(0 0% 0% / 0.46);
-  --shadow-xl: 0 32px 100px hsl(0 0% 0% / 0.52);
-  --shadow-2xl: 0 40px 120px hsl(0 0% 0% / 0.6);
+
+  /* Multi-cluster theme accents */
+  --accent-infra: 38 92% 50%;
+  --accent-mlops: 271 91% 65%;
+  --accent-lead: 160 84% 39%;
+  --accent-cyan: 199 89% 48%;
+
+  /* Spatial obsidian shadows */
+  --shadow-2xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --shadow-md: 0 16px 44px rgba(0, 0, 0, 0.65);
+  --shadow-lg: 0 24px 80px rgba(0, 0, 0, 0.75);
+  --shadow-xl: 0 32px 100px rgba(0, 0, 0, 0.85);
+  --shadow-2xl: 0 40px 120px rgba(0, 0, 0, 0.95);
 
   --primary-border: hsl(var(--primary));
   --secondary-border: hsl(var(--secondary));
@@ -158,15 +174,143 @@
 
 @layer utilities {
   .font-display {
-    font-family: "Cabinet Grotesk", "Satoshi", sans-serif;
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-variant-numeric: tabular-nums;
   }
 
   .text-balance {
     text-wrap: balance;
   }
 
+  /* Spatial Glass Bento Cards & Panels */
+  .bento-card,
   .panel {
-    @apply border border-card-border bg-card shadow-sm;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(14, 31, 43, 0.1);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.12s ease-out;
+  }
+
+  .dark .bento-card,
+  .dark .panel {
+    background: rgba(11, 15, 26, 0.65);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+  }
+
+  .bento-card:hover,
+  .panel:hover {
+    border-color: rgba(14, 31, 43, 0.25);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12);
+  }
+
+  .dark .bento-card:hover,
+  .dark .panel:hover {
+    border-color: rgba(56, 189, 248, 0.35);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.6), 0 0 20px rgba(56, 189, 248, 0.12);
+  }
+
+  /* Luminous Borders */
+  .border-luminous {
+    border: 1px solid rgba(14, 31, 43, 0.12);
+  }
+  .dark .border-luminous {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .border-luminous-cyan {
+    border: 1px solid rgba(14, 165, 233, 0.4);
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.1);
+  }
+  .dark .border-luminous-cyan {
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.15);
+  }
+  .border-luminous-amber {
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.1);
+  }
+  .dark .border-luminous-amber {
+    border: 1px solid rgba(245, 158, 11, 0.35);
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.15);
+  }
+  .border-luminous-violet {
+    border: 1px solid rgba(168, 85, 247, 0.4);
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.1);
+  }
+  .dark .border-luminous-violet {
+    border: 1px solid rgba(168, 85, 247, 0.35);
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.15);
+  }
+  .border-luminous-emerald {
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.1);
+  }
+  .dark .border-luminous-emerald {
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+  }
+
+  /* Glowing Telemetry Badges */
+  .telemetry-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(14, 165, 233, 0.25);
+    background: rgba(224, 242, 254, 0.7);
+    padding: 0.25rem 0.75rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: rgb(3, 105, 161);
+    box-shadow: 0 0 12px rgba(14, 165, 233, 0.08);
+  }
+  .dark .telemetry-badge {
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    background: rgba(8, 47, 73, 0.35);
+    color: rgb(186, 230, 253);
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.15);
+  }
+
+  .telemetry-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 9999px;
+    background-color: rgb(56, 189, 248);
+    box-shadow: 0 0 8px rgb(56, 189, 248);
+  }
+
+  .telemetry-dot-amber {
+    background-color: rgb(245, 158, 11);
+    box-shadow: 0 0 8px rgb(245, 158, 11);
+  }
+
+  .telemetry-dot-violet {
+    background-color: rgb(168, 85, 247);
+    box-shadow: 0 0 8px rgb(168, 85, 247);
+  }
+
+  .telemetry-dot-emerald {
+    background-color: rgb(16, 185, 129);
+    box-shadow: 0 0 8px rgb(16, 185, 129);
+  }
+
+  /* 3D Perspective Mouse-Tilt Container */
+  .tilt-card {
+    transform-style: preserve-3d;
+    will-change: transform;
+    transition: transform 0.15s ease-out;
+  }
+
+  .tilt-card-content {
+    transform: translateZ(20px);
   }
 
   .hairline {

@@ -1,5 +1,5 @@
 {
-  "include": ["src/**/*", "shared/**/*", "server/**/*", "script/**/*", ".astro/types.d.ts"],
+  "include": ["src/**/*", "shared/**/*", "script/**/*", ".astro/types.d.ts"],
   "exclude": ["node_modules", "build", "dist", "**/*.test.ts"],
   "compilerOptions": {
     "incremental": true,

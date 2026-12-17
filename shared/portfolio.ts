@@ -20,6 +20,12 @@ export const portfolio: Portfolio = {
     summary:
       "Production engineer with three years at Meta building and operating Tier-0 distributed systems, now pairing that operational foundation with an MBA and a self-directed MLOps transition aimed at reliability engineering, MLOps, and AI infrastructure roles.",
     rolesOfInterest: ROLES_OF_INTEREST,
+    portrait: {
+      src: "/portrait.webp",
+      alt: "Crupanshu Udani",
+      roleBadge: "ROOT PLATFORM NODE (ONLINE)",
+      frameStyle: "cyber-hud",
+    },
     links: [
       { label: "GitHub", href: "https://github.com/CrupanshuUdani" },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/crupanshu-udani/" },
@@ -29,6 +35,7 @@ export const portfolio: Portfolio = {
   navigation: [
     { label: "About", href: "#about" },
     { label: "Impact", href: "#impact" },
+    { label: "Architecture", href: "#architecture" },
     { label: "Experience", href: "#experience" },
     { label: "Projects", href: "#projects" },
     { label: "Skills", href: "#skills" },
@@ -48,6 +55,12 @@ export const portfolio: Portfolio = {
       kicker: "Quantified impact",
       title: "Infrastructure scale, made observable and faster.",
       subtitle: "Measured results from operating Tier-0 infrastructure at Meta scale.",
+    },
+    architecture: {
+      kicker: "PRODUCTION MLOPS ARCHITECTURE",
+      title: "End-to-End MLOps Reference Platform",
+      subtitle:
+        "Bridging Meta Tier-0 distributed systems scale to modern ML platform engineering: from petabyte-scale streaming storage waves to sub-millisecond vLLM serving and automated drift guardrails.",
     },
     experience: {
       kicker: "Experience",
@@ -112,6 +125,117 @@ export const portfolio: Portfolio = {
     "Replaced manual, error-prone operational workflows with automation, autoscaling, and proactive monitoring, cutting toil and incident response time.",
     "Raised developer velocity by building staging environments, internal tooling, and testing frameworks that other engineers relied on daily.",
   ],
+  mlopsArchitecture: [
+    {
+      id: "ingestion",
+      stageNumber: 1,
+      title: "Data Ingestion & Storage Wave",
+      subtitle: "High-Throughput Streaming & Batch Ingestion",
+      clusterId: "identity",
+      stack: ["Kafka", "Spark Streaming", "Hive", "RocksDB", "Distributed Storage"],
+      sreNuance:
+        "Zero-loss backpressure buffering, decoupled ingestion partitions handling 10+ PB indexed daily across global data tiers.",
+      metrics: [
+        { label: "Daily Volume", value: "10+ PB/day" },
+        { label: "Stream Latency", value: "< 15s" },
+        { label: "Durability", value: "99.999%" },
+      ],
+      accentColor: "#06b6d4",
+    },
+    {
+      id: "feature-store",
+      stageNumber: 2,
+      title: "Feature Store (Offline + Online KV)",
+      subtitle: "Low-Latency Serving & Point-in-Time Correctness",
+      clusterId: "memcache",
+      stack: ["Feast", "Redis", "CacheLib / Memcached", "RocksDB"],
+      sreNuance:
+        "Bridges Meta Tier-0 caching (CacheLib) to ML feature serving. Point-in-time joins prevent data leakage; sub-5ms P99 key-value retrieval for real-time inference.",
+      metrics: [
+        { label: "P99 KV Lookup", value: "< 3ms" },
+        { label: "Cache Hit Rate", value: "99.95%" },
+        { label: "Feature Skew", value: "0 Skew" },
+      ],
+      accentColor: "#f59e0b",
+    },
+    {
+      id: "training",
+      stageNumber: 3,
+      title: "Automated Training (Ray/Kubeflow)",
+      subtitle: "Reproducible Distributed Orchestration",
+      clusterId: "milestones",
+      stack: ["Ray Train", "Kubeflow Pipelines", "PyTorch DDP/FSDP", "MLflow"],
+      sreNuance:
+        "Multi-node GPU scheduling with automated spot-instance preemption recovery, elastic training checkpointing, and deterministic lineage hashing.",
+      metrics: [
+        { label: "Fleet Compute", value: "~100K Cores" },
+        { label: "Spot Recovery", value: "< 90s" },
+        { label: "GPU Utilization", value: "94%" },
+      ],
+      accentColor: "#10b981",
+    },
+    {
+      id: "serving",
+      stageNumber: 4,
+      title: "Model Serving (vLLM/KServe)",
+      subtitle: "High-Throughput Low-Latency LLM/Inference Gateway",
+      clusterId: "mlops",
+      stack: ["vLLM", "KServe", "Triton Inference Server", "Envoy Gateway"],
+      sreNuance:
+        "Continuous dynamic batching, PagedAttention VRAM memory management, warm pool autoscaling, model weight streaming (3–10m pull sync) for cold starts.",
+      metrics: [
+        { label: "TTFT Latency", value: "Sub-15ms" },
+        { label: "Dynamic Batching", value: "4.2x Throughput" },
+        { label: "Availability", value: "99.99%" },
+      ],
+      accentColor: "#a855f7",
+    },
+    {
+      id: "monitoring",
+      stageNumber: 5,
+      title: "Drift Guardrails (Evidently)",
+      subtitle: "Closed-Loop Telemetry & Canary Rollbacks",
+      clusterId: "mlops",
+      stack: ["Evidently AI", "Prometheus", "Grafana", "OpenTelemetry", "Argo Rollouts"],
+      sreNuance:
+        "Continuous KS-test and Wasserstein distance calculation on feature embeddings; automated canary traffic shifting and automated circuit breaker rollback.",
+      metrics: [
+        { label: "Anomaly Alert", value: "< 60s" },
+        { label: "Canary Rollback", value: "< 30s" },
+        { label: "Downtime", value: "0% Degradation" },
+      ],
+      accentColor: "#ec4899",
+    },
+  ],
+  simulatorPresets: {
+    replicationSizes: [
+      { sizeGb: 100, label: "100 GB" },
+      { sizeGb: 500, label: "500 GB (Nominal)" },
+      { sizeGb: 1000, label: "1 TB" },
+      { sizeGb: 5000, label: "5 TB" },
+    ],
+    pushPullDefaults: {
+      mode: "pull",
+      sizeGb: 500,
+    },
+    autoscalingDefaults: {
+      nominalQpsBillion: 4.2,
+      surgeQpsBillion: 10.4,
+      staticServers: 100000,
+      wattsPerServer: 50,
+    },
+    driftThresholds: {
+      nominalDelta: 0.02,
+      warningDelta: 0.08,
+      criticalDelta: 0.14,
+      spikeDelta: 0.22,
+    },
+    tokenEconomicsDefaults: {
+      qps: 250,
+      tokensPerRequest: 1024,
+      modelType: "8b-dense",
+    },
+  },
   about: [
     "I spent nearly three years as a Production Engineer inside Meta's Core Infra org, on the Core Data team, keeping Tier-0 services healthy at roughly 10 billion queries per second and 10+ petabytes indexed daily. That foundation was built earlier at Infosys, shipping and maintaining an internet banking platform, and through a Master's in Computer Science at UT Arlington focused on databases and intelligent systems.",
     "I'm currently pursuing an MBA at Westcliff University (started January 2026) alongside a self-directed MLOps transition through InterviewKickstart, pairing Meta's production-systems discipline with machine learning infrastructure and the business judgment to make platform investment decisions. I'm building toward roles at the intersection of reliability engineering, MLOps, and AI infrastructure.",

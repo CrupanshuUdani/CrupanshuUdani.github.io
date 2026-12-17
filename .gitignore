@@ -26,3 +26,13 @@ docs/superpowers/
 
 # Claude Code plugin session state — local only
 .no-amnesia/
+
+# Teamwork agent metadata — local only
+.agents/
+
+# VS Code settings — local only
+.vscode/
+
+# graft's local graph cache & ripgrep config — regenerable, not committed (run `graft build`).
+/graft/
+.ignore
