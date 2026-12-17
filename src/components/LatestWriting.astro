@@ -12,14 +12,14 @@ const copy = portfolio.sections.writing;
     <section class="bg-secondary/45 py-20" id="writing">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <p class="font-mono text-xs font-bold uppercase tracking-[0.18em] text-muted-foreground">{copy.kicker}</p>
-        <h2 class="font-display mt-3 text-3xl font-extrabold tracking-tight">{copy.title}</h2>
+        <h2 class="font-display mt-3 text-3xl font-medium tracking-[-0.022em]">{copy.title}</h2>
         <div class="mt-10 grid gap-5 md:grid-cols-2">
           {posts.map((post) => (
             <article class="panel rounded-xl p-6">
               <p class="font-mono text-xs font-bold uppercase tracking-[0.18em] text-muted-foreground">
                 <time datetime={post.data.pubDate.toISOString()}>{formatPostDate(post.data.pubDate)}</time>
               </p>
-              <h3 class="font-display mt-3 text-xl font-extrabold tracking-tight">
+              <h3 class="font-sans mt-3 text-xl font-semibold tracking-[-0.014em]">
                 <a href={`/writing/${post.id}/`}>{post.data.title}</a>
               </h3>
             </article>
